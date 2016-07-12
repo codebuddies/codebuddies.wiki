@@ -6,35 +6,36 @@ Bitbucket - https://bitbucket.org/distalx/cb-v2-stage
 Github - http://github.com/codebuddiesdotorg/cb-v2-scratch
 
 
-Staging deployment
+###Staging deployment
 
 git pull heroku master
 git push heroku master
 
 
-Production deployment
+###Production deployment
 
 We deploy from a private repo on bitbucket (https://bitbucket.org/distalx/cb-v2-stage). DM @linda if you’d like access.
 
 To deploy the project to production from bitbucket, follow the instructions below:
 
 Bitbucket setup
-$ git clone https://cbv2@bitbucket.org/distalx/cb-v2-stage.git cb-bitbucket
+`$ git clone https://cbv2@bitbucket.org/distalx/cb-v2-stage.git cb-bitbucket`
 
 On Github
-$ git remote add bitbucket https://cbv2@bitbucket.org/distalx/cb-v2-stage.git
+`$ git remote add bitbucket https://cbv2@bitbucket.org/distalx/cb-v2-stage.git`
 
 //deploy to the bitbucket repo
-$ git push bitbucket master:<your branch on bitbucket>
+`$ git push bitbucket master:<your branch on bitbucket>`
 
 On the bitbucket checkout
+```
 $ git checkout -b <your branch>
 $ git pull origin <your branch>
 $ git checkout staging
 $ git pull
 $ git merge <your branch>
 $ git push origin staging
-
+```
 
 On the roadmap
 Travis CI -> add so tests can run automatically each time someone submits a pull request
