@@ -19,13 +19,19 @@ We deploy from a private repo on bitbucket (https://bitbucket.org/distalx/cb-v2-
 To deploy the project to production from bitbucket, follow the instructions below:
 
 Bitbucket setup
-`$ git clone https://cbv2@bitbucket.org/distalx/cb-v2-stage.git cb-bitbucket`
+```
+$ git clone https://cbv2@bitbucket.org/distalx/cb-v2-stage.git cb-bitbucket
+```
 
 On Github
-`$ git remote add bitbucket https://cbv2@bitbucket.org/distalx/cb-v2-stage.git`
+```
+$ git remote add bitbucket https://cbv2@bitbucket.org/distalx/cb-v2-stage.git
+```
 
 //deploy to the bitbucket repo
-`$ git push bitbucket master:<your branch on bitbucket>`
+```
+$ git push bitbucket master:<your branch on bitbucket>
+```
 
 On the bitbucket checkout
 ```
