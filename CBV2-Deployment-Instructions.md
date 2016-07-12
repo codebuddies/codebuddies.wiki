@@ -1,9 +1,9 @@
-Nginx
-SSL Certificate - @distalx created one using https://certbot.eff.org/
-Kadira
-Codeship - https://codeship.com/projects/160453
-Bitbucket - https://bitbucket.org/distalx/cb-v2-stage
-Github - http://github.com/codebuddiesdotorg/cb-v2-scratch
+- Nginx
+- SSL Certificate - @distalx created one using https://certbot.eff.org/
+- Kadira
+- Codeship - https://codeship.com/projects/160453
+- Bitbucket - https://bitbucket.org/distalx/cb-v2-stage
+- Github - http://github.com/codebuddiesdotorg/cb-v2-scratch
 
 
 ###Staging deployment
