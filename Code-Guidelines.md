@@ -1,0 +1,4 @@
+- Use camelCase wherever possible
+- If a variable's value does not change after initial assignment, use `const` instead of `var`. Read more here: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+- If a variable is meant to be local, use `let` instead of `var`. Read more here: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
+- When writing an anonymous function, try to use the arrow function, which have a shorter syntax compared to function expressions: [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
