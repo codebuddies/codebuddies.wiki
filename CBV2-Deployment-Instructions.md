@@ -35,13 +35,16 @@ $ git push bitbucket master:<your branch on bitbucket>
 
 On the bitbucket checkout
 ```
-$ git checkout -b <your branch>
+$ git checkout -b <your branch> (if you don't already have a branch named after your username here; otherwise, just check out your branch. For example, @linda would often do `git checkout linda`)
 $ git pull origin <your branch>
 $ git checkout staging
 $ git pull
 $ git merge <your branch>
 $ git push origin staging
 ```
+
+Note: 
+We encrypt our settings.json and mup.json files -- they may show up as settings.json.enc or mup.json.enc. Please DM @linda for more instructions if you've changed a value in settings.json or mup.json and need to encrypt the file.
 
 On the roadmap
 Travis CI -> add so tests can run automatically each time someone submits a pull request
