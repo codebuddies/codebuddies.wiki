@@ -87,7 +87,7 @@ $ git pull origin master.
 3) Next, Contributor Y will check out the staging branch on the bitbucket repo and pull the latest staging branch changes from the staging remote.
 ```
 $ git checkout staging.
-$ git pull staging staging //here staging remote is point to a bitbucket repo.
+$ git pull staging staging //here the staging remote is pointing to the bitbucket repo.
 ```
 
 4) Now, Contributor Y will merge in the branch they created earlier into the staging branch, and push to deploy it.
