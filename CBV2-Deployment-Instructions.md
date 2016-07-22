@@ -6,7 +6,7 @@
 - Github - http://github.com/codebuddiesdotorg/cb-v2-scratch
 
 
-## How to deploy to the STAGING site at http://cbv2-staging.herokuapp.com from a checkout of the github repo:
+## ***How to deploy to the STAGING site at http://cbv2-staging.herokuapp.com from a checkout of the github repo:***
 
 ```
 $ git pull heroku master
@@ -23,7 +23,7 @@ origin	https://github.com/codebuddiesdotorg/cb-v2-scratch.git (push)
 ```
 
 
-## How to deploy to the PRODUCTION site at http://codebuddies.org:
+## ***How to deploy to the PRODUCTION site at http://codebuddies.org:***
 
 We deploy from a private repo on bitbucket (https://bitbucket.org/distalx/cb-v2-stage). DM @linda if you’d like access.
 
