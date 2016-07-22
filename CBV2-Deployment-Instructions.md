@@ -70,8 +70,9 @@ This is how our deployment cycle works:
 4. When we're ready to deploy to the production site, at http://codebuddies.org, we'll follow the steps below.
 
 contributor Y then pull the changes to bitbucket repo into his/her branch
-// On the Bitbucket repo
-1) Contributor Y creates out a new branch. 
+#### On the Bitbucket repo
+
+1) Contributor Y creates a new branch that describes the changes they're going to merge into `staging`.
 
 ```
 $ git checkout -b new-branch-name
