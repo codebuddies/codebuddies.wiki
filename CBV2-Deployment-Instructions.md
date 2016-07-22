@@ -72,7 +72,7 @@ This is how our deployment cycle works:
 contributor Y then pull the changes to bitbucket repo into his/her branch
 #### On the Bitbucket repo
 
-1) Contributor Y creates a new branch that describes the changes they're going to merge into `staging`.
+1) Contributor Y creates a new branch that describes the changes they're going to merge into the `staging` branch on the bitbucket repo.
 
 ```
 $ git checkout -b new-branch-name
