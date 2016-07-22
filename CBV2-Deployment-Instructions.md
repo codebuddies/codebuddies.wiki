@@ -104,7 +104,7 @@ current release is `0.2.0.24`, and named so because we're on CodeBuddies Version
 
 As of 7/21/2016, we've deployed 24 times. We can increment this number every time we deploy to production. The file to find and edit is `public/releases.txt`.
 
-Note: 
+### Notes: 
 We encrypt our settings.json and mup.json files -- they may show up as settings.json.enc or mup.json.enc. Please DM @linda for more instructions if you've changed a value in settings.json or mup.json and need to encrypt the file.
 
 On the roadmap
