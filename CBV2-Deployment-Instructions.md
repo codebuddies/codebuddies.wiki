@@ -6,10 +6,19 @@
 - Github - http://github.com/codebuddiesdotorg/cb-v2-scratch
 
 
-###Staging deployment
+###How to deploy to the staging site at cbv2-staging.herokuapp.com from a checkout of the github repo
 
-git pull heroku master
-git push heroku master
+- $ git pull heroku master
+- $ git push heroku master
+
+`git remote -v`
+
+```
+heroku	https://git.heroku.com/cbv2-staging.git (fetch)
+heroku	https://git.heroku.com/cbv2-staging.git (push)
+origin	https://github.com/codebuddiesdotorg/cb-v2-scratch.git (fetch)
+origin	https://github.com/codebuddiesdotorg/cb-v2-scratch.git (push)
+```
 
 
 ###Production deployment
