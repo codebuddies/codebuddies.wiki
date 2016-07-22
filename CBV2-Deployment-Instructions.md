@@ -71,23 +71,25 @@ This is how our deployment cycle works:
 
 contributor Y then pull the changes to bitbucket repo into his/her branch
 // On the Bitbucket repo
-1. Contributor Y creates out a new branch. 
+1) Contributor Y creates out a new branch. 
+
 ```
 $ git checkout -b new-branch-name
 ```
-2. Contributor Y pulls the latest github `master` into this new branch.
+
+2) Contributor Y pulls the latest github `master` into this new branch.
 ```
 $ git pull origin master. 
 // Remember that the origin remote points to the github repo.
 ```
 
-3. Next, Contributor Y will check out the staging branch on the bitbucket repo and pull the latest staging branch changes from the staging remote.
+3) Next, Contributor Y will check out the staging branch on the bitbucket repo and pull the latest staging branch changes from the staging remote.
 ```
 $ git checkout staging.
 $ git pull staging staging //here staging remote is point to a bitbucket repo.
 ```
 
-4. Now, Contributor Y will merge in the branch they created earlier into the staging branch, and push to deploy it.
+4) Now, Contributor Y will merge in the branch they created earlier into the staging branch, and push to deploy it.
 ```
 $ git merge Y //here Y is a branch where we pulled the code from github master.
 git push staging staging // we pushed the code to staging.
