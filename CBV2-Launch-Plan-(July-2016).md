@@ -17,7 +17,7 @@
 - In general we can share links to hangouts as we create/schedule them during the beta week
 ##Issues to solve that would improve the launch experience:
 
-- Maybe change the meta description from “We're a community of people learning to code via peer-to-peer Google Hangouts. Learning with others helps us learn faster. The project is free and open-sourced.” to “We're a community learning code via a Slack chatroom, a Facebook Group, and peer-to-peer Google Hangouts. Learning with others helps us learn faster. The project is free, open-sourced, and 100% community-built.” (https://github.com/codebuddiesdotorg/cb-v2-scratch/issues/140)
+~~- Maybe change the meta description from “We're a community of people learning to code via peer-to-peer Google Hangouts. Learning with others helps us learn faster. The project is free and open-sourced.” to “We're a community learning code via a Slack chatroom, a Facebook Group, and peer-to-peer Google Hangouts. Learning with others helps us learn faster. The project is free, open-sourced, and 100% community-built.” (https://github.com/codebuddiesdotorg/cb-v2-scratch/issues/140)~~
 
 - The single page looks a little squashed with the “upcoming” text on the left. (https://github.com/codebuddiesdotorg/cb-v2-scratch/issues/141)
 
