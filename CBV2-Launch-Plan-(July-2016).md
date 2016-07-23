@@ -33,6 +33,8 @@
 
 - Does it make sense that the creator of the hangout is the only one who can “activate” the button? (https://github.com/codebuddiesdotorg/cb-v2-scratch/issues/144)
 
+- Fix http://codebuddies.org/todayilearned
+
 - Linda will follow up individually with people to make sure they like their bios on the about page.
 - Set up a slackbot on Slack so that new Slack signups get a link to the website and an explanation about how it works. (https://github.com/codebuddiesdotorg/cb-v2-scratch/issues/145)
     - Point them to #introduce-yourself
