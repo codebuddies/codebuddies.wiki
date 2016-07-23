@@ -25,7 +25,7 @@
 
 - Check: is the 1-hour slack and email hangout reminder working?
 
-- Schema changes (?) - @distalx wanted to take this on, but if he doesn’t have time to work on this it’s not a problem. (https://github.com/codebuddiesdotorg/cb-v2-scratch/issues/132)
+~~- Schema changes (?) - @distalx wanted to take this on, but if he doesn’t have time to work on this it’s not a problem. (https://github.com/codebuddiesdotorg/cb-v2-scratch/issues/132)~~
 
 - Mailing newsletter: figure out a way to automatically import Slack signups into tinyletter.com/codebuddies, or use a service besides tinyletter to make it easier to send out announcements (https://github.com/codebuddiesdotorg/cb-v2-scratch/issues/143)
 
