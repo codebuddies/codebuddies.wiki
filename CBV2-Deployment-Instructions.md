@@ -96,18 +96,19 @@ $ git merge Y //here Y is a branch where we pulled the code from github master.
 git push staging staging // we pushed the code to staging.
 ```
 
-From here, Codeship will take over and deploy the code to http://codebuddies.org
+From here, [Codeship](https://codeship.com/projects/160473) will take over and deploy the code to http://codebuddies.org
 
-Just to avoid confusion about which code is deployed on server, @distalx added a release file - so one can simply find out which release is currently on production by 
+5) Just to avoid confusion about which code is deployed on server, @distalx added a release file - so one can simply find out which release is currently on production by 
 visiting [https://codebuddies.org/release.txt](https://codebuddies.org/release.txt). For example, the
 current release is `0.2.0.24`, and named so because we're on CodeBuddies Version 2 -- so the version is 0.2.0. and the last digits represent the number times we we've deployed. 
 
-As of 7/21/2016, we've deployed 24 times. We can increment this number every time we deploy to production. The file to find and edit is `public/releases.txt`.
+As of 7/21/2016, we've deployed 24 times. We can increment this number every time we deploy to production. The file to find and edit is `public/releases.txt` on the `bitbucket` repo.
+
 
 ### Notes: 
 We encrypt our settings.json and mup.json files -- they may show up as settings.json.enc or mup.json.enc. Please DM @linda for more instructions if you've changed a value in settings.json or mup.json and need to encrypt the file.
 
-On the roadmap
+### On the roadmap:
 Travis CI -> add so tests can run automatically each time someone submits a pull request
 
  
