@@ -8,13 +8,6 @@
 
 ## ***How to deploy to the STAGING site at http://cbv2-staging.herokuapp.com from a checkout of the github repo:***
 
-First, `heroku repo:purge_cache`.
-
-```
-$ git pull heroku master
-$ git push heroku master
-```
-
 When you type `git remote -v`, you should see:
 
 ```
@@ -24,6 +17,11 @@ origin	https://github.com/codebuddiesdotorg/cb-v2-scratch.git (fetch)
 origin	https://github.com/codebuddiesdotorg/cb-v2-scratch.git (push)
 ```
 
+```
+$ heroku repo:purge_cache
+$ git pull heroku master
+$ git push heroku master
+```
 
 ## ***How to deploy to the PRODUCTION site at http://codebuddies.org:***
 
