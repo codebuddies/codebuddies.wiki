@@ -8,6 +8,8 @@
 
 ## ***How to deploy to the STAGING site at http://cbv2-staging.herokuapp.com from a checkout of the github repo:***
 
+First, `heroku repo:purge_cache`.
+
 ```
 $ git pull heroku master
 $ git push heroku master
