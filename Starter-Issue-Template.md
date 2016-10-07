@@ -1,17 +1,17 @@
 ```
 This is a starter issue, highly inspired by the great job of the folks at [Hoodie](https://github.com/hoodiehq). 👍
 
-## 🎃🙀👕🔭😻 Hacktoberfest: Free T-Shirt from DigitalOcean for Your Open-Source Contributions!
+#### 🎃🙀👕🔭😻 Hacktoberfest: Free T-Shirt from DigitalOcean for Your Open-Source Contributions!
 
 If you haven’t yet, [sign up for Hacktoberfest](https://hacktoberfest.digitalocean.com/) to earn an exclusive T-Shirt, which you can win after making four open pull requests.
 
-## 🤔 What you will need to know to fix this issue
+#### 🤔 What you will need to know to fix this issue
 
 HTML, and some [Spacebars syntax](http://meteorcapture.com/spacebars/), since this app is coded using MeteorJS.
 
 Hint: the file you'll need to look at primarily is `client/templates/hangout/hangout.html`.
 
-## 🎯 The Goal
+#### 🎯 The Goal
 
 There is a starburst near the button, and on top of the button.
 
@@ -25,7 +25,7 @@ We need to remove the duplicate starburst at the top of the button. (See: screen
 
 2. Please read our [contributing.md](https://github.com/codebuddiesdotorg/cb-v2-scratch/blob/master/contributing.md) document to get started. You'll need to run the app locally, and create a branch for this issue.
 
-3. Ask in this thread or in the #codebuddies-meta channel on our Slack if you run into any questions or problems.
+3. fix the issue/add the feature
 
 4. Open a PR to master branch, mentioning this issue number. Simply opening a valid PR counts for your Hacktoberfest participation!
 
@@ -33,5 +33,8 @@ We need to remove the duplicate starburst at the top of the button. (See: screen
 
 
 ```
+#### 🤔❓ Questions
+
+Ask in this thread or in the #codebuddies-meta channel on our Slack if you run into any questions or problems.
 
 
