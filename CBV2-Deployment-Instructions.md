@@ -6,7 +6,7 @@
 - Github - http://github.com/codebuddiesdotorg/cb-v2-scratch
 
 
-## ***How to deploy to the STAGING site at http://cbv2-staging.herokuapp.com from a checkout of the github repo:***
+## ***How to deploy to the STAGING site at https://codebuddies.herokuapp.com/ from a checkout of the github repo:***
 
 When you type `git remote -v`, you should see:
 
@@ -66,7 +66,7 @@ This is how our deployment cycle works:
 
 1. Contributor X creates a pull request to the Github repo.
 2. Contributor Y merges that pull request into the `master` branch.
-3. Every few days, we'll deploy a batch of pull requests into the staging site at http://cbv2-staging.herokuapp.com to test the changes. 
+3. Every few days, we'll deploy a batch of pull requests into the staging site at https://codebuddies.herokuapp.com/ to test the changes. 
 4. When we're ready to deploy to the production site, at http://codebuddies.org, we'll follow the steps below.
 
 contributor Y then pull the changes to bitbucket repo into his/her branch
